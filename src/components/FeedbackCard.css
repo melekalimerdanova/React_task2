@@ -1,0 +1,19 @@
+.feedback-card {
+  width: 290px;
+  margin: 12px;
+  padding: 20px;
+  box-sizing: border-box;
+  text-align: left;
+  background-color: #261b2e;
+  border: 2px solid #f48fb1;
+  border-radius: 22px;
+}
+
+.feedback-author {
+  color: #f48fb1;
+  margin-bottom: 8px;
+}
+
+.feedback-text {
+  color: #fce4ec;
+}

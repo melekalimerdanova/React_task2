@@ -1,0 +1,17 @@
+.feedback-wrapper {
+  padding: 40px 20px;
+  text-align: center;
+  border-top: 3px solid #f48fb1;
+}
+
+.feedback-heading {
+  color: #f48fb1;
+  font-size: 2.3em;
+  margin-bottom: 20px;
+}
+
+.feedback-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}

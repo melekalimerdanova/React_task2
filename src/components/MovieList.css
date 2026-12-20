@@ -1,0 +1,16 @@
+.films-wrapper {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.section-heading {
+  color: #f48fb1;
+  font-size: 2.5em;
+  margin-bottom: 25px;
+}
+
+.films-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}

@@ -1,0 +1,55 @@
+.film-card {
+  width: 270px;
+  margin: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #261b2e;
+  border: 2px solid #f48fb1;
+  border-radius: 24px;
+}
+
+.poster-area {
+  position: relative;
+}
+
+.film-order {
+  position: absolute;
+  top: 10px;
+  left: 14px;
+  padding: 4px 10px;
+  border-radius: 15px;
+  color: #fce4ec;
+  background-color: #16101b;
+  font-size: 0.9em;
+}
+
+.popular-label {
+  position: absolute;
+  z-index: 10;
+  color: #16101b;
+  background-color: #f48fb1;
+  padding: 3px 10px;
+  border-radius: 12px;
+  top: 8px;
+  right: 12px;
+  font-size: 0.85em;
+}
+
+.film-title {
+  height: 60px;
+  color: #ffffff;
+  font-size: 1.25em;
+  margin-top: 12px;
+}
+
+.film-category {
+  color: #f48fb1;
+  margin-bottom: 8px;
+}
+
+.film-detail {
+  margin-top: 8px;
+  color: #d7cde0;
+  font-size: 0.95em;
+}
